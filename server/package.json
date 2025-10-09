@@ -1,0 +1,47 @@
+{
+    "name": "rural-entrepreneurship-server",
+    "version": "1.0.0",
+    "description": "Backend server for Rural Entrepreneurship Platform - AI-Powered Business Plan Generator",
+    "main": "server.js",
+    "type": "module",
+    "scripts": {
+        "dev": "nodemon server.js",
+        "start": "node server.js",
+        "seed:schemes": "node scripts/seedFinancingSchemes.js",
+        "seed:force": "FORCE_RESEED=true node scripts/seedFinancingSchemes.js"
+    },
+    "keywords": [
+        "rural",
+        "entrepreneurship",
+        "ai",
+        "groq",
+        "sarvam",
+        "business-plan",
+        "multilingual",
+        "voice-ai",
+        "financing",
+        "rag"
+    ],
+    "author": "",
+    "license": "ISC",
+    "dependencies": {
+        "@clerk/clerk-sdk-node": "^5.1.6",
+        "@clerk/express": "^1.7.37",
+        "axios": "^1.12.2",
+        "chromadb": "^3.0.17",
+        "chromadb-default-embed": "^2.14.0",
+        "cors": "^2.8.5",
+        "dotenv": "^16.6.1",
+        "express": "^4.21.2",
+        "form-data": "^4.0.4",
+        "groq-sdk": "^0.8.0",
+        "mongoose": "^8.19.1",
+        "multer": "^1.4.5-lts.1"
+    },
+    "devDependencies": {
+        "nodemon": "^3.1.10"
+    },
+    "directories": {
+        "test": "tests"
+    }
+}
